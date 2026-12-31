@@ -1,5 +1,5 @@
 import type { MetaProps } from "runes-meta-tags";
-import { ANALYTICS_ID } from "$env/static/private";
+import { ANALYTICS_ID } from "$app/env/private";
 import { metaTitle, metaDescription, metaImg } from "runes-meta-tags";
 
 export const load = ({ url }) => {

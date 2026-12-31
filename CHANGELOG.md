@@ -1,5 +1,12 @@
 # svelte-icon-webkit
 
+## 0.13.0
+
+### Minor Changes
+
+- **Breaking:** now requires SvelteKit ^3.0.0 and Svelte ^5.57.1.
+  Replaced deprecated `use:` actions with attachments.
+
 ## 0.12.2
 
 ### Patch Changes

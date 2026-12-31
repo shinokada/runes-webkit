@@ -25,7 +25,7 @@ export function replaceLibImport(componentString: string | undefined, libraryNam
     throw new Error("Invalid componentString: Expected a string");
   }
 
-  return componentString.replace(/from '\$lib'/g, `from '${libraryName}'`);
+  return componentString.replace(/from ['"][$#]lib['"]/g, `from '${libraryName}'`);
 }
 
 export function copyToClipboard(text: string): Promise<void> {

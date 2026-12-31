@@ -73,20 +73,20 @@
   <TabItem title="Pages">
     <List>
       <Li>Home</Li>
-      <Li
-        >Guide
+      <Li>
+        Guide
         <List>
           <Li>Custom icons</Li>
           <Li>Global icons</Li>
-          <Li
-            >Svelte 4
+          <Li>
+            Svelte 4
             <List>
               <Li>Getting started</Li>
               <Li>Props</Li>
             </List>
           </Li>
-          <Li
-            >Svelte 5
+          <Li>
+            Svelte 5
             <List>
               <Li>Getting started</Li>
               <Li>Props</Li>
@@ -108,8 +108,9 @@
 <p>
   If you prefer to use the starter, please refer to <A
     href="https://github.com/shinokada/runes-webkit-starter"
-    >https://github.com/shinokada/runes-webkit-starter</A
-  >.
+  >
+    https://github.com/shinokada/runes-webkit-starter
+  </A>.
 </p>
 
 <H2>Installation</H2>
@@ -177,9 +178,9 @@
 
 <p>There are two ways to style components.</p>
 <p>
-  Use Developer tools to find CSS class names. It starts and ends with underscore, like <Code
-    >_iconPage_div_1_</Code
-  >.
+  Use Developer tools to find CSS class names. It starts and ends with underscore, like <Code>
+    _iconPage_div_1_
+  </Code>.
 </p>
 
 <p>The first part is the abbriviation of the component name and the second part is tag name.</p>
@@ -223,9 +224,9 @@
 <H2>Tests</H2>
 
 <p>
-  Please refer to <A href="https://github.com/shinokada/runes-webkit/blob/main/tests/test.ts"
-    >tests/test.ts</A
-  >
+  Please refer to <A href="https://github.com/shinokada/runes-webkit/blob/main/tests/test.ts">
+    tests/test.ts
+  </A>
 </p>
 
 <Tabs>

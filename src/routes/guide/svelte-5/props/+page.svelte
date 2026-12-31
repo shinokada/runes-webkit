@@ -23,9 +23,9 @@
 <HighlightCompo lang="ts" code={modules["./md/size.md"] as string} />
 
 <p>
-  You can add a custom size using Tailwind CSS by including the desired classes in the <Code
-    >class</Code
-  > prop. For example:
+  You can add a custom size using Tailwind CSS by including the desired classes in the <Code>
+    class
+  </Code> prop. For example:
 </p>
 
 <HighlightCompo lang="ts" code={modules["./md/size-2.md"] as string} />
@@ -54,9 +54,9 @@
 <H2>Dark mode</H2>
 
 <p>
-  If you are using the dark mode on your website with Tailwind CSS, add your dark mode class to the <Code
-    >class</Code
-  > prop.
+  If you are using the dark mode on your website with Tailwind CSS, add your dark mode class to the <Code>
+    class
+  </Code> prop.
 </p>
 
 <HighlightCompo lang="ts" code={modules["./md/dark-mode.md"] as string} />
@@ -64,9 +64,9 @@
 <H2>A11y</H2>
 
 <p>
-  All icons have aria-label. For example <Code>AddressBookSolid</Code> has <Code
-    >aria-label="addressbook solid"</Code
-  >. Use <Code>ariaLabel</Code> prop to modify the <Code>aria-label</Code> value.
+  All icons have aria-label. For example <Code>AddressBookSolid</Code> has <Code>
+    aria-label="addressbook solid"
+  </Code>. Use <Code>ariaLabel</Code> prop to modify the <Code>aria-label</Code> value.
 </p>
 
 <HighlightCompo lang="ts" code={modules["./md/a11y.md"] as string} />
@@ -105,9 +105,9 @@
 <H2>Events</H2>
 
 <p>
-  The following events are forwarded as the default. Since all the components are using <Code
-    >...restProps</Code
-  >, you can add any events.
+  The following events are forwarded as the default. Since all the components are using <Code>
+    ...restProps
+  </Code>, you can add any events.
 </p>
 
 <HighlightCompo lang="ts" code={modules["./md/events.md"] as string} />

@@ -61,17 +61,19 @@
       {#if pkgName && pkgVersion && repoUrl}
         <Li class={cn("hover:text-primary-700 hover:underline", liClass)}>
           <!-- eslint-disable-next-line svelte/no-navigation-without-resolve -->
-          <a href={repoUrl} class={cn("me-4 hover:underline md:me-6", aClass)}
-            >{pkgName[0].toUpperCase() + pkgName.slice(1)} : {pkgVersion}</a
-          >
+          <a href={repoUrl} class={cn("me-4 hover:underline md:me-6", aClass)}>
+            {pkgName[0].toUpperCase() + pkgName.slice(1)} : {pkgVersion}
+          </a>
         </Li>
       {/if}
       {#if runaticsVersion}
         <Li class={cn("hover:text-primary-700 hover:underline", liClass)}>
           <a
             href="https://runatics.codewithshin.com/"
-            class={cn("me-4 hover:underline md:me-6", aClass)}>Runatics: {runaticsVersion}</a
+            class={cn("me-4 hover:underline md:me-6", aClass)}
           >
+            Runatics: {runaticsVersion}
+          </a>
         </Li>
       {/if}
       {#if runesMetaTagsVersion}
@@ -79,8 +81,9 @@
           <a
             href="https://runes-meta-tags.codewithshin.com/"
             class={cn("me-4 hover:underline md:me-6", aClass)}
-            >Runes Meta Tags: {runesMetaTagsVersion}</a
           >
+            Runes Meta Tags: {runesMetaTagsVersion}
+          </a>
         </Li>
       {/if}
       {#if svelteRuneHighlightVersion}
@@ -88,52 +91,57 @@
           <a
             href="https://svelte-rune-highlight.codewithshin.com/"
             class={cn("me-4 hover:underline md:me-6", aClass)}
-            >Svelte Rune Highlight: {svelteRuneHighlightVersion}</a
           >
+            Svelte Rune Highlight: {svelteRuneHighlightVersion}
+          </a>
         </Li>
       {/if}
       {#if runeswebkitVersion}
         <Li class={cn("hover:text-primary-700 hover:underline", liClass)}>
           <a
             href="https://runes-webkit.codewithshin.com/"
-            class={cn("me-4 hover:underline md:me-6", aClass)}>Runes Webkit: {runeswebkitVersion}</a
+            class={cn("me-4 hover:underline md:me-6", aClass)}
           >
+            Runes Webkit: {runeswebkitVersion}
+          </a>
         </Li>
       {/if}
       {#if svelteVersion}
         <Li class={cn("hover:text-primary-700 hover:underline", liClass)}>
-          <a href="https://svelte.dev/" class={cn("me-4 hover:underline md:me-6", aClass)}
-            >Svelte: {svelteVersion}</a
-          >
+          <a href="https://svelte.dev/" class={cn("me-4 hover:underline md:me-6", aClass)}>
+            Svelte: {svelteVersion}
+          </a>
         </Li>
       {/if}
       {#if svelteKitVersion}
         <Li class={cn("hover:text-primary-700 hover:underline", liClass)}>
           <a
             href="https://kit.svelte.dev/docs/introduction"
-            class={cn("me-4 hover:underline md:me-6", aClass)}>SvelteKit: {svelteKitVersion}</a
+            class={cn("me-4 hover:underline md:me-6", aClass)}
           >
+            SvelteKit: {svelteKitVersion}
+          </a>
         </Li>
       {/if}
       {#if flowbitesvelteVersion}
         <Li class={cn("hover:text-primary-700 hover:underline", liClass)}>
-          <a href="https://flowbite-svelte.com/" class={cn("me-4 hover:underline md:me-6", aClass)}
-            >Flowbite Svelte: {flowbitesvelteVersion}</a
-          >
+          <a href="https://flowbite-svelte.com/" class={cn("me-4 hover:underline md:me-6", aClass)}>
+            Flowbite Svelte: {flowbitesvelteVersion}
+          </a>
         </Li>
       {/if}
       {#if viteVersion}
         <Li class={cn("hover:text-primary-700 hover:underline", liClass)}>
-          <a href="https://vitejs.dev/" class={cn("me-4 hover:underline md:me-6", aClass)}
-            >Vite: {viteVersion}</a
-          >
+          <a href="https://vitejs.dev/" class={cn("me-4 hover:underline md:me-6", aClass)}>
+            Vite: {viteVersion}
+          </a>
         </Li>
       {/if}
       {#if tailwindcssVersion}
         <Li class={cn("hover:text-primary-700 hover:underline", liClass)}>
-          <a href="https://tailwindcss.com/docs" class={cn("me-4 hover:underline md:me-6", aClass)}
-            >Tailwindcss: {tailwindcssVersion}</a
-          >
+          <a href="https://tailwindcss.com/docs" class={cn("me-4 hover:underline md:me-6", aClass)}>
+            Tailwindcss: {tailwindcssVersion}
+          </a>
         </Li>
       {/if}
       {#if children}

@@ -44,16 +44,11 @@
     "my-4 pl-2.5 text-sm font-semibold uppercase tracking-wide text-gray-900 dark:text-white";
 
   let headings: LinkType[] = $state([]);
-  /* eslint-disable @typescript-eslint/no-unused-vars */
-  function init(_: HTMLElement) {
+  function init() {
     const observer: MutationObserver = new MutationObserver(toc);
     observer.observe(document.body, { childList: true, subtree: true });
 
-    return {
-      destroy() {
-        observer.disconnect();
-      }
-    };
+    return () => observer.disconnect();
   }
 
   function indent(name: string | undefined) {
@@ -70,7 +65,7 @@
 </script>
 
 <div class={cn(classDiv1, div1Class)}>
-  <div use:init class={cn(classDiv2, div2Class)}>
+  <div {@attach init} class={cn(classDiv2, div2Class)}>
     {#if headings.length}
       <div class={cn(classDiv3, div3Class)}>
         <div class={cn(classDiv4, div4Class)}>

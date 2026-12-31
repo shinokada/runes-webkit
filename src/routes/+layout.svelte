@@ -113,8 +113,9 @@
   <NavBrand href="/">
     <span
       class="text-primary-900 dark:text-primary-500 ml-4 self-center text-2xl font-semibold whitespace-nowrap xl:ml-8 xl:text-3xl"
-      >Runes Webkit</span
     >
+      Runes Webkit
+    </span>
   </NavBrand>
   <div class="flex justify-end xl:order-2">
     <NavHamburger class="order-3" />
@@ -180,8 +181,9 @@
         <SidebarBrand>
           <span
             class="sr-only ml-8 self-center text-lg font-semibold whitespace-nowrap dark:text-white"
-            >Runes Webkit</span
           >
+            Runes Webkit
+          </span>
         </SidebarBrand>
         {#each newSidebarList as { name, Icon, children, href } (name)}
           {#if children}

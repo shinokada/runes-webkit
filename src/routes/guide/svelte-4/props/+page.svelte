@@ -53,9 +53,9 @@
 <H2>Dark mode</H2>
 
 <p>
-  If you are using the dark mode on your website with Tailwind CSS, add your dark mode class to the <Code
-    >class</Code
-  > prop.
+  If you are using the dark mode on your website with Tailwind CSS, add your dark mode class to the <Code>
+    class
+  </Code> prop.
 </p>
 
 <p>Let's use <Code>dark</Code> for the dark mode class as an example.</p>
@@ -65,9 +65,9 @@
 <H2>aria-label</H2>
 
 <p>
-  All icons have aria-label. For example <Code>AdminLineUserFaces</Code> has <Code
-    >aria-label="admin line user faces"</Code
-  >. Use <Code>ariaLabel</Code> prop to modify the <Code>aria-label</Code> value.
+  All icons have aria-label. For example <Code>AdminLineUserFaces</Code> has <Code>
+    aria-label="admin line user faces"
+  </Code>. Use <Code>ariaLabel</Code> prop to modify the <Code>aria-label</Code> value.
 </p>
 
 <HighlightCompo lang="ts" code={modules["./md/a11y.md"] as string} />

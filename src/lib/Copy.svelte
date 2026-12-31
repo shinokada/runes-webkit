@@ -42,7 +42,7 @@
 <button
   type="button"
   class={cn("ml-4", btnClass)}
-  use:clickToCopy={iconName}
+  {@attach (node) => clickToCopy(node, iconName).destroy}
   onclick={copySuccess}
   {...attributes}
 >

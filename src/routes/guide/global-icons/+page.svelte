@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { Code, H1, H2, CodeWrapper } from "$lib";
+  import { Code, H1, H2, CodeWrapper } from "#lib";
   import { HighlightCompo } from "svelte-rune-highlight";
   import * as ExampleComponents from "./examples/";
   const exampleModules = import.meta.glob("./examples/*.svelte", {

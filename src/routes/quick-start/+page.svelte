@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { Code, H1, H2 } from "$lib";
+  import { Code, H1, H2 } from "#lib";
   import { HighlightCompo } from "svelte-rune-highlight";
   import { List, Li, Checkbox } from "flowbite-svelte";
   const modules = import.meta.glob("./md/*.md", {

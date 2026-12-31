@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { Code, H1, H2, H3 } from "$lib";
+  import { Code, H1, H2, H3 } from "#lib";
   import { HighlightCompo } from "svelte-rune-highlight";
   const modules = import.meta.glob("./md/*.md", {
     query: "?raw",

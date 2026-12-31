@@ -1,8 +1,8 @@
 <script lang="ts">
   import { Card } from "flowbite-svelte";
   import type { ClassValue } from "svelte/elements";
-  import { cn } from "$lib";
-  import type { CardType } from "$lib";
+  import { cn } from "#lib";
+  import type { CardType } from "#lib";
   import type { HTMLAttributes } from "svelte/elements";
 
   interface Props extends HTMLAttributes<HTMLDivElement> {

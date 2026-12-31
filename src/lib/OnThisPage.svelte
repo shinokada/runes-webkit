@@ -1,8 +1,8 @@
 <script lang="ts">
   import type { ClassValue } from "svelte/elements";
-  import { cn } from "$lib";
+  import { cn } from "#lib";
   import { Dropdown, DropdownItem, DropdownDivider } from "flowbite-svelte";
-  import { ChevronDownOutline } from "$lib";
+  import { ChevronDownOutline } from "#lib";
   import { onMount } from "svelte";
 
   interface LinkType {

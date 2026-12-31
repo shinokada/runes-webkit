@@ -1,7 +1,7 @@
 <script lang="ts">
   import type { Snippet } from "svelte";
   import type { ClassValue } from "svelte/elements";
-  import { cn } from "$lib";
+  import { cn } from "#lib";
   import { Card, List, Li } from "flowbite-svelte";
 
   interface Props {

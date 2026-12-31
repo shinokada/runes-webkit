@@ -141,7 +141,7 @@ export function convertToKebabCase(str: string) {
  * @example
  * import type { Component } from 'svelte';
  * import * as icons from '../supertiny-samples'
- * import { filterStringKeys } from '$lib'
+ * import { filterStringKeys } from '#lib'
  * const keyIcons = filterStringKeys(icons);
  * <IconPage icons={keyIcons as Component} threeTabs={false} title="No Tabs" />
  *

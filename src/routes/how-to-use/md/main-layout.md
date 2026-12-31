@@ -14,7 +14,7 @@
 		random_tailwind_color,
 		XSolid,
 		Bluesky
-	} from '$lib';
+	} from '#lib';
 	import {
 		Navbar,
 		NavLi,

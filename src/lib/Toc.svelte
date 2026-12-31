@@ -1,6 +1,6 @@
 <script lang="ts">
   import type { ClassValue } from "svelte/elements";
-  import { cn } from "$lib";
+  import { cn } from "#lib";
 
   interface LinkType {
     name: string;

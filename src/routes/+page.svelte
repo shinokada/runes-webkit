@@ -8,7 +8,7 @@
     InfoCircleOutline,
     cards,
     info
-  } from "$lib";
+  } from "#lib";
   import { A } from "flowbite-svelte";
 
   const brand = {

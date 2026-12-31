@@ -2,8 +2,8 @@
   import { Badge } from "flowbite-svelte";
   import type { Snippet } from "svelte";
   import type { ClassValue } from "svelte/elements";
-  import { cn } from "$lib";
-  import { clickToCopy } from "$lib";
+  import { cn } from "#lib";
+  import { clickToCopy } from "#lib";
   import type { HTMLAttributes } from "svelte/elements";
 
   interface Props extends HTMLAttributes<HTMLButtonElement> {

@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { CodeWrapper, H2 } from "$lib";
+  import { CodeWrapper, H2 } from "#lib";
   import { HighlightCompo } from "svelte-rune-highlight";
   import { AddressBookOutline } from "../../../flowbite-samples";
 

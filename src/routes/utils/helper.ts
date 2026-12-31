@@ -1,5 +1,5 @@
 import type { Component } from "svelte";
-import { type ListType, CogOutline, ExpandOutline, GridPlusOutline, sidebarList } from "$lib";
+import { type ListType, CogOutline, ExpandOutline, GridPlusOutline, sidebarList } from "#lib";
 
 const extra: ListType[] = [
   {

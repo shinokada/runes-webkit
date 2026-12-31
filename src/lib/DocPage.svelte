@@ -1,8 +1,8 @@
 <script lang="ts">
   import type { Snippet } from "svelte";
-  import { Toc, extract } from "$lib";
+  import { Toc, extract } from "#lib";
   import type { ClassValue } from "svelte/elements";
-  import { cn } from "$lib";
+  import { cn } from "#lib";
   import type { HTMLAttributes } from "svelte/elements";
 
   interface Props extends HTMLAttributes<HTMLElement> {

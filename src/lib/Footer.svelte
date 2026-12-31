@@ -1,7 +1,7 @@
 <script lang="ts">
   import { Footer, FooterBrand, FooterLink, FooterLinkGroup } from "flowbite-svelte";
   import type { ClassValue } from "svelte/elements";
-  import { cn } from "$lib";
+  import { cn } from "#lib";
 
   type BrandClasses = {
     aClass?: ClassValue;

@@ -1,7 +1,7 @@
 <script lang="ts">
   import type { Component } from 'svelte';
   import { IconPage, filterIconsByKeyword } from 'runes-webkit'
-  import * as icons from '$lib'
+  import * as icons from '#lib'
 
   const keywordsToInclude = 'Outline';
   const keyIcons = filterIconsByKeyword(icons, keywordsToInclude);

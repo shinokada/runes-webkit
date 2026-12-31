@@ -1,10 +1,10 @@
 <script lang="ts">
   import { Tabs, Label, TabItem } from "flowbite-svelte";
-  import { random_hex_color_code, random_tailwind_color } from "$lib";
+  import { random_hex_color_code, random_tailwind_color } from "#lib";
   import type { Component } from "svelte";
-  import { Copy } from "$lib";
+  import { Copy } from "#lib";
   import type { ClassValue } from "svelte/elements";
-  import { cn } from "$lib";
+  import { cn } from "#lib";
 
   interface Props {
     icons: Record<string, Component>;

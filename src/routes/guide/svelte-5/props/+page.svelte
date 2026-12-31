@@ -1,7 +1,7 @@
 <script lang="ts">
-  import { CodeWrapper, Code, H1, H2, H3 } from "$lib";
+  import { CodeWrapper, Code, H1, H2, H3 } from "#lib";
   import { HighlightCompo } from "svelte-rune-highlight";
-  import { ClipboardListOutline } from "$lib";
+  import { ClipboardListOutline } from "#lib";
   const modules = import.meta.glob("./md/*.md", {
     query: "?raw",
     import: "default",

@@ -2,7 +2,7 @@
   import { page } from "$app/state";
   import { Sidebar, SidebarGroup, SidebarItem, SidebarDropdownWrapper } from "flowbite-svelte";
   import type { ClassValue } from "svelte/elements";
-  import { cn } from "$lib";
+  import { cn } from "#lib";
   import type { ListType } from "./types";
 
   interface Props {

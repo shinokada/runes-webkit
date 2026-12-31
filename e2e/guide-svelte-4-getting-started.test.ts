@@ -5,7 +5,6 @@ const description = "How to get started with Runes Webkit v1";
 const imgUrl = "https://open-graph-vercel.vercel.app/api/svelte-heros";
 
 test.beforeEach(async ({ page }) => {
-  console.log(`Running ${test.info().title}`);
   await page.goto("/guide/svelte-4/getting-started");
 });
 

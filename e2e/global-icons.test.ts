@@ -4,7 +4,6 @@ const description = "How to create a global icon using setContext with Runes Web
 const imgUrl = "https://open-graph-vercel.vercel.app/api/svelte-heros";
 
 test.beforeEach(async ({ page }) => {
-  console.log(`Running ${test.info().title}`);
   await page.goto("/guide/global-icons");
 });
 

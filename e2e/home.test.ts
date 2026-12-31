@@ -7,7 +7,6 @@ const keywords = "svelte, runes, webkit, ui, components";
 const imgUrl = "https://open-graph-vercel.vercel.app/api/runes-webkit";
 
 test.beforeEach(async ({ page }) => {
-  console.log(`Running ${test.info().title}`);
   await page.goto("/");
 });
 

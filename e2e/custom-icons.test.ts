@@ -3,7 +3,6 @@ const title = "Custom icons - Runes Webkit";
 const description = "How to create a custom icons with Runes Webkit";
 const imgUrl = "https://open-graph-vercel.vercel.app/api/svelte-heros";
 test.beforeEach(async ({ page }) => {
-  console.log(`Running ${test.info().title}`);
   await page.goto("/guide/custom-icons");
 });
 

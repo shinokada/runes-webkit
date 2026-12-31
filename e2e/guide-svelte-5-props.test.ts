@@ -4,7 +4,6 @@ const description = "How to use Runes Webkit v2 props";
 const imgUrl = "https://open-graph-vercel.vercel.app/api/svelte-heros";
 
 test.beforeEach(async ({ page }) => {
-  console.log(`Running ${test.info().title}`);
   await page.goto("/guide/svelte-5/props");
 });
 

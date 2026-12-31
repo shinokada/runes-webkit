@@ -4,7 +4,6 @@ const description = "Easily Find & Copy SVG Icon name for Your Project";
 const imgUrl = "https://open-graph-vercel.vercel.app/api/svelte-remix";
 
 test.beforeEach(async ({ page }) => {
-  console.log(`Running ${test.info().title}`);
   await page.goto("/icons");
 });
 
